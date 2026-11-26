@@ -79,6 +79,12 @@
       <div class="table-wrap"><table id="results-table"><caption></caption><thead></thead><tbody></tbody></table></div>
       <div class="pose-highlight"><div><span class="step">SPARSE BUNDLE ADJUSTMENT</span><h3>43.83 mm W-MPJPE on ARCTIC.</h3><p>Sparse BA improves on 46.79 mm from streaming inference alone.</p></div><a class="text-link" href="#compare">Compare reconstructions</a></div>
       <figure class="paper-figure result-figure"><img src="assets/figures/camera.webp" alt="InfiniHand manuscript figure comparing camera-space hand reconstruction and 2D overlays" loading="lazy"><figcaption><strong>Camera-space reconstruction.</strong> Mesh projections show articulation and image alignment, and the insets compare hand placement in the camera X–Z plane.</figcaption></figure>
+      <figure id="world-qualitative" class="paper-figure result-figure">
+        <a href="assets/figures/world-qualitative.webp" target="_blank" rel="noopener" aria-label="Open the full-size world-space comparison">
+          <img src="assets/figures/world-qualitative.webp" width="2560" height="939" alt="World-space hand motion from InfiniHand and five baselines alongside ground-truth hand trajectories" loading="lazy">
+        </a>
+        <figcaption><strong>World-space qualitative comparison.</strong> Successive hand meshes show how InfiniHand and the baselines reconstruct articulation and trajectories in a shared world frame.</figcaption>
+      </figure>
     </section>
     <section id="citation" class="wrap section citation-section"><div class="section-heading"><h2>Citation</h2></div><div class="citation-top"><span>BibTeX · arXiv preprint</span><button id="copy-citation" class="small-button" type="button">Copy citation</button></div><pre class="citation-block" tabindex="0"><code id="bibtex">@misc{ren2026infinihand,
   title  = {InfiniHand: Streaming World-Space Hand Motion Estimation from Egocentric Video},
