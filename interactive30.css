@@ -1,0 +1,5 @@
+.review-grid .frame-pair { display:grid; grid-template-columns:1fr; min-width:0; }
+.review-grid[data-view="rgb"] .frame-pair { grid-template-columns:1fr 1fr; }
+.review-grid.comparison-view[data-view="rgb"] > canvas.shared3d { visibility:visible; }
+.review-grid .comparison-stage { aspect-ratio:250/168; }
+.review-grid .projection-panel[hidden], .review-grid .world-panel[hidden] { display:none; }

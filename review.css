@@ -1,0 +1,31 @@
+.compare-anchor { margin-top: 36px; }
+.compare-anchor > h3 { font-size: 28px; margin: 0 0 16px; }
+#scene-picker { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; margin-bottom: 16px; }
+.scene-choice { display: grid; justify-items: stretch; gap: 4px; padding: 4px; background: white; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); font-size: 14px; }
+.scene-choice img { display: block; width: 100%; aspect-ratio: 1.5; object-fit: cover; border-radius: 3px; }
+.scene-choice[aria-pressed="true"] { background: var(--soft); border-color: var(--accent); color: var(--accent); font-weight: 650; }
+.demo-toolbar #load-status { text-align: right; }
+.review-grid .comparison-stage { position: relative; }
+.review-grid .comparison-stage canvas { visibility: visible; position: absolute; inset: 0; }
+.review-grid .comparison-stage.world-panel { touch-action: none; cursor: grab; min-height: 0; }
+.review-grid .comparison-stage.world-panel:active { cursor: grabbing; }
+.review-grid .comparison-stats { display: block; color: var(--muted); font-size: 13px; padding: 5px 4px; min-height: 30px; font-variant-numeric: tabular-nums; }
+.review-grid .shared3d { position: absolute; inset: 0; pointer-events: none; }
+.review-grid .world-panel[hidden], .review-grid .projection-panel[hidden], .toggle[hidden], #world-actions[hidden] { display: none; }
+#load-status:not(:empty) { color: var(--muted); }
+.legend-swatch.left { background: #426ee2; }
+.legend-swatch.right { background: #e45250; }
+.legend-swatch.gt { background: #a5b0aa; border: 0; }
+.sample-legend { margin-left: 7px; }
+.sequence-results { margin-top: 18px; }
+#result-datasets { flex-wrap: wrap; max-width: 100%; }
+#results-table th:not(:first-child), #results-table td:not(:first-child) { text-align: center; }
+#results-table td { white-space: nowrap; }
+@media (max-width: 600px) { #scene-picker { grid-template-columns: repeat(4,minmax(0,1fr)); } .scene-choice { font-size: 12px; } }
+@media (max-width: 560px) { .review-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .demo-toolbar { align-items: flex-start; } }
+.review-grid[data-view="world"] .comparison-stage canvas { visibility: visible; }
+.review-grid > canvas[hidden] { display: none; }
+.review-grid .ours-name { color: var(--accent); }
+.comparison-toolbar button:disabled { cursor: default; }
+#fullrate-comparison { display:block; width:100%; aspect-ratio:1536/440; background:#15241f; }
+#fullrate-comparison[hidden], #interactive-playback[hidden], #playback-format[hidden] { display:none; }

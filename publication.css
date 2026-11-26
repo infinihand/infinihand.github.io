@@ -1,0 +1,12 @@
+.authors,.affiliations{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:18px;row-gap:5px;margin:0 auto}
+.authors{max-width:920px;font-size:17px;font-weight:550}
+.affiliations{max-width:900px;margin-top:14px;color:var(--muted);font-size:14px}
+.authors span,.affiliations span{white-space:nowrap}
+.authors sup,.affiliations sup{color:var(--accent);margin-inline:3px;font-size:.73em}
+.project-links{flex-wrap:wrap}
+.resource-icon{width:17px;height:17px;flex:none}
+.citation-section{max-width:960px}
+.citation-top{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:14px}
+.citation-block{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:18px;overflow:auto;font-size:14px}
+#copy-status{min-height:1.5em;color:var(--muted);font-size:14px}
+@media(max-width:760px){.authors{font-size:15px;column-gap:12px}.affiliations{font-size:13px;column-gap:12px}.affiliations span{white-space:normal}.masthead nav{flex-wrap:wrap;justify-content:flex-end}.citation-block{font-size:13px}}
